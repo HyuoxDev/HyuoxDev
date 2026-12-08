@@ -1,10 +1,10 @@
 <div align="center">
 
-# ¡Hola! Soy Hyuox 👋
+# ¡Hola! Soy Juan 👋
 
 ### Desarrollador de bots para Discord 🤖🎵 | Colombia 🇨🇴
 
-[![Website](https://img.shields.io/badge/kazuto.app-black?style=for-the-badge&logo=google-chrome&logoColor=white)](http://kazuto.app)
+[![Website](https://img.shields.io/badge/zonevra.com-black?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.zonevra.com)
 
 </div>
 
@@ -34,7 +34,6 @@
 | Proyecto | Descripción |
 |---|---|
 | 🎵 [Zonevra](https://github.com/HyuoxDev/Zonevra) | Reproductor de música web + bot de Discord, con jams en vivo, playlists colaborativas y generación de playlists con IA |
-| 📱 [KazutoApp](https://github.com/HyuoxDev/KazutoApp) | Proyecto personal (kazuto.app) |
 
 ---
 
@@ -42,8 +41,8 @@
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=HyuoxDev&show_icons=true&theme=radical&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HyuoxDev&layout=compact&theme=radical&hide_border=true)
+![Followers](https://img.shields.io/github/followers/HyuoxDev?style=for-the-badge&label=Followers&color=blue)
+![Repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FHyuoxDev&color=green)
 
 </div>
 
@@ -51,6 +50,7 @@
 
 ### 📫 Contacto
 
-[![Website](https://img.shields.io/badge/-kazuto.app-informational?style=flat-square)](http://kazuto.app)
+[![Email](https://img.shields.io/badge/support%40zonevra.com-informational?style=flat-square&logo=gmail&logoColor=white)](mailto:support@zonevra.com)
+[![Website](https://img.shields.io/badge/zonevra.com-informational?style=flat-square&logo=google-chrome&logoColor=white)](https://www.zonevra.com)
 
 </div>

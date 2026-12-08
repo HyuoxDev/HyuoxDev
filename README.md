@@ -1,6 +1,6 @@
 <div align="center">
 
-# ¡Hola! Soy Juan 👋
+# ¡Hola! Soy Hyuox 👋
 
 ### Desarrollador de bots para Discord 🤖🎵 | Colombia 🇨🇴
 
@@ -34,8 +34,7 @@
 | Proyecto | Descripción |
 |---|---|
 | 🎵 [Zonevra](https://github.com/HyuoxDev/Zonevra) | Reproductor de música web + bot de Discord, con jams en vivo, playlists colaborativas y generación de playlists con IA |
-| 💬 [Holaaa-](https://github.com/HyuoxDev/Holaaa-) | Bot con una gran variedad de comandos |
-| 🐾 [Miauri-Bot](https://github.com/HyuoxDev/Miauri-Bot) | Bot escrito en JavaScript |
+| 📱 [KazutoApp](https://github.com/HyuoxDev/KazutoApp) | Proyecto personal (kazuto.app) |
 
 ---
 

@@ -8,7 +8,7 @@
 
 ## 01 / Detrás de la pantalla
 
-¡Hola! Soy **Juan**, aunque en internet probablemente me conozcas como **HyuoxDev**. Soy de Colombia, estudio Derecho y disfruto convertir ideas en cosas que otras personas puedan utilizar.
+¡Hola! Soy **Juan**, aunque en internet probablemente me conozcas como **HyuoxDev**. Soy de Colombia, estudio Ingeniería de Software y disfruto convertir ideas en cosas que otras personas puedan utilizar.
 
 Empecé creando bots de Discord por curiosidad. Entre errores, proyectos abandonados y muchas noches programando, descubrí que me gusta tanto construir software como entender cómo funciona.
 

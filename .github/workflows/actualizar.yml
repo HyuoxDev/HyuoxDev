@@ -1,0 +1,30 @@
+name: Actualizar perfil
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: actualizar-perfil
+  cancel-in-progress: false
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/actualizar.mjs
+        env:
+          LASTFM_USER: ${{ vars.LASTFM_USER }}
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          ZONEVRA_STATS_URL: ${{ vars.ZONEVRA_STATS_URL }}
+          ZONEVRA_STATS_TOKEN: ${{ secrets.ZONEVRA_STATS_TOKEN }}
+      - name: Guardar cambios
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/now-playing.svg assets/zonevra-live.svg
+          git diff --cached --quiet || (git commit -m 'Actualizar tarjetas del perfil' && git push)
